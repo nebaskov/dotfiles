@@ -1,21 +1,6 @@
-tap "cleishm/neo4j"
 tap "hashicorp/tap"
-tap "minio/stable"
-tap "mongodb/brew"
-tap "ngrok/ngrok"
-tap "treeverse/lakefs"
 # Codec library for encoding and decoding AV1 video streams
 brew "aom"
-# Interpreted, interactive, object-oriented programming language
-brew "python@3.14"
-# Official Amazon AWS command-line interface
-brew "awscli"
-# C library of Git core methods that is re-entrant and linkable
-brew "libgit2"
-# Clone of cat(1) with syntax highlighting and Git integration
-brew "bat"
-# Resource monitor. C++ version and continuation of bashtop and bpytop
-brew "btop"
 # Core application library for C
 brew "glib"
 # X.Org: Library for common extensions to the X11 protocol
@@ -26,8 +11,6 @@ brew "ccls"
 brew "cmake"
 # Cryptographic recipes and primitives for Python
 brew "cryptography"
-# Pack, ship and run any application as a lightweight container
-brew "docker"
 # XML 1.0 parser
 brew "expat"
 # GNU compiler collection
@@ -38,8 +21,6 @@ brew "libtiff"
 brew "gdk-pixbuf"
 # LLVM's OpenMP runtime library
 brew "libomp"
-# GitHub command-line tool
-brew "gh"
 # OpenType text shaping engine
 brew "harfbuzz"
 # Framework for layout and rendering of i18n text
@@ -58,6 +39,8 @@ brew "kubernetes-cli"
 brew "ldns"
 # Library for encoding and decoding .avif files
 brew "libavif"
+# C library of Git core methods that is re-entrant and linkable
+brew "libgit2"
 # Postgres C API library
 brew "libpq", link: true
 # Library to render SVG files using Cairo
@@ -70,6 +53,8 @@ brew "lighttpd"
 brew "llama.cpp"
 # Find what models run on your hardware
 brew "llmfit"
+# Experimental optional static type checker for Python
+brew "mypy"
 # NCurses Disk Usage
 brew "ncdu"
 # Incremental parsing library
@@ -82,16 +67,12 @@ brew "netcat"
 brew "netpbm"
 # Port scanning utility for large networks
 brew "nmap"
-# Open-source, cross-platform JavaScript runtime environment
-brew "node"
 # Manage multiple Node.js versions
 brew "nvm"
 # Open client for Cisco AnyConnect VPN
 brew "openconnect"
 # OpenBSD freely-licensed SSH connectivity tools
 brew "openssh"
-# Cryptography and SSL/TLS Toolkit
-brew "openssl@1.1"
 # Swiss-army knife of markup format conversion
 brew "pandoc"
 # Display directories as trees (with optional color/HTML output)
@@ -102,6 +83,8 @@ brew "pass"
 brew "pkgconf"
 # Tool for managing OCI containers and pods
 brew "podman"
+# Alternative to docker-compose using podman
+brew "podman-compose"
 # Object-relational database system
 brew "postgresql@11"
 # Protocol buffers (Google's data interchange format)
@@ -114,6 +97,8 @@ brew "python-urllib3"
 brew "python-requests"
 # Interpreted, interactive, object-oriented programming language
 brew "python@3.13"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
 # Search tool like grep and The Silver Searcher
 brew "ripgrep"
 # Non-interactive SSH password auth
@@ -126,13 +111,21 @@ brew "tcl-tk"
 brew "telnet"
 # Terminal multiplexer
 brew "tmux"
+# Command-line utility to manage Tarantool applications
+brew "tt"
+# Fast, keyboard-driven terminal UI for todo.txt
+brew "tuxedo"
 # Extremely fast Python package installer and resolver, written in Rust
 brew "uv"
-# Internet file retriever
-brew "wget"
+# Terminal spreadsheet multitool for discovering and arranging data
+brew "visidata"
+# Web browser focusing on privacy
+cask "brave-browser"
 # App to build and share containerised applications and microservices
 cask "docker-desktop"
+# Hack patched with Nerd Fonts developer icons
 cask "font-hack-nerd-font"
+# Meslo LG patched with Nerd Fonts developer icons
 cask "font-meslo-lg-nerd-font"
 # Full TeX Live distribution with GUI applications
 cask "mactex"
@@ -142,22 +135,21 @@ cask "miniconda"
 cask "scroll-reverser"
 # JDK from the Eclipse Foundation (Adoptium)
 cask "temurin"
+# Open-source code editor
+cask "visual-studio-code"
 # GPU-accelerated cross-platform terminal emulator and multiplexer
-cask "wezterm"
-vscode "anysphere.cursorpyright"
-vscode "anysphere.remote-ssh"
-vscode "catppuccin.catppuccin-vsc-icons"
-vscode "mikestead.dotenv"
+cask "wezterm@nightly"
+vscode "albert.tabout"
+vscode "charliermarsh.ruff"
+vscode "detachhead.basedpyright"
+vscode "devassistant.devassistant-vscode"
+vscode "mechatroner.rainbow-csv"
 vscode "ms-azuretools.vscode-containers"
 vscode "ms-python.debugpy"
 vscode "ms-python.python"
-vscode "ms-toolsai.jupyter"
-vscode "ms-toolsai.jupyter-renderers"
-vscode "ms-toolsai.vscode-jupyter-cell-tags"
-vscode "ms-toolsai.vscode-jupyter-slideshow"
+vscode "ms-python.vscode-python-envs"
 vscode "tamasfe.even-better-toml"
 go "github.com/nebaskov/gwt"
 cargo "rustlings"
 cargo "xsv"
 uv "ty"
-npm "@earendil-works/pi-coding-agent"

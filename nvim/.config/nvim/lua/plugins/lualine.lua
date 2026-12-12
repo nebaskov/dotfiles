@@ -25,7 +25,10 @@ return {
             tabline = {},
             winbar = {},
             inactive_winbar = {},
-            extensions = {}
+            extensions = {},
+            options = {
+                theme = "16color"
+            }
         })
     end
 }

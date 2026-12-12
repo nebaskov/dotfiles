@@ -36,7 +36,6 @@ return {
                 "jinja_lsp",
                 "jsonls",
                 "lua_ls",
-                "markdown_oxide",
                 "nginx_language_server",
                 "pyright",
                 "rust_analyzer",

@@ -45,6 +45,7 @@ else
 fi
 
 alias v="nvim"
+alias todo="tuxedo '/Users/nikolya/Library/Mobile Documents/com~apple~CloudDocs/todo/todo.txt'"
 
 # Yandex Cloud CLI.
 [ -r "$HOME/yandex-cloud/path.bash.inc" ] && source "$HOME/yandex-cloud/path.bash.inc"
@@ -115,3 +116,10 @@ unset __mamba_setup
 if [ -r "$HOME/.zshrc.local" ]; then
   source "$HOME/.zshrc.local"
 fi
+
+# bun completions
+[ -s "/Users/nikolya/.bun/_bun" ] && source "/Users/nikolya/.bun/_bun"
+
+# bun
+export BUN_INSTALL="$HOME/.bun"
+export PATH="$BUN_INSTALL/bin:$PATH"

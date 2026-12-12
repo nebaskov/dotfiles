@@ -13,8 +13,12 @@ config.initial_rows = 45
 
 -- or, changing the font size and color scheme.
 -- for color schemes search https://wezterm.org/colorschemes/a/index.html
-config.font_size = 14
-config.color_scheme = 'Abernathy'
+config.font_size = 15
+config.color_scheme = 'Everforest Dark (Gogh)'
+
+-- workaround for bug
+config.window_decorations = "MACOS_USE_BACKGROUND_COLOR_AS_TITLEBAR_COLOR|TITLE|RESIZE"
+config.native_macos_fullscreen_mode = true
 
 -- shortcuts
 config.keys = {

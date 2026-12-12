@@ -37,3 +37,6 @@ vim.opt.colorcolumn = ""
 vim.g.mapleader = " "
 
 vim.o.mouse = "a"
+
+vim.opt.termguicolors = false
+vim.cmd.colorscheme("default")
